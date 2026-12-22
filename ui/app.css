@@ -854,7 +854,7 @@
   @keyframes store-shimmer { to { background-position:-150% 0; } }
   .store-dialog { padding:0; border:1px solid #ffffff1a; border-radius:14px; background:#172331; color:var(--text); width:min(980px,calc(100vw - 40px)); max-width:none; max-height:calc(100dvh - 48px); overflow:auto; box-shadow:0 30px 100px #0009; }
   .store-dialog::backdrop { background:#030a13c9; backdrop-filter:blur(7px); }
-  .store-close { position:sticky; float:right; top:14px; margin:14px 14px -54px 0; z-index:6; height:36px; width:36px; padding:0; border-radius:50%; background:#09131dcc; color:white; font-size:25px; line-height:1; border:1px solid #ffffff30; }
+  .store-close { position:sticky; float:right; top:14px; margin:14px 14px -54px 0; z-index:6; height:36px; width:36px; padding:0; justify-content:center; border-radius:50%; background:#09131dcc; color:white; font-size:25px; line-height:1; border:1px solid #ffffff30; }
   .detail-banner { height:195px; }
   .detail-banner::after { content:""; position:absolute; inset:0; z-index:2; background:linear-gradient(0deg,#172331,transparent 70%); }
   .detail-content { padding:0 30px 30px; position:relative; }
@@ -1103,7 +1103,7 @@
   #settingsWorkspace > section { max-width:1040px; margin:0; }
   #settingsWorkspace button, #settingsWorkspace summary, #settingsWorkspace select, #appsLinux button { min-height:44px; height:auto; }
   .install-chooser { width:min(720px,calc(100vw - 24px)); max-height:calc(100dvh - 32px); overflow:auto; }
-  .install-chooser .store-close { width:44px; height:44px; position:static; margin-left:auto; flex:none; justify-content:center; }
+  .install-chooser .store-close { width:44px; height:44px; position:static; margin-left:auto; flex:none; }
   .install-chooser-head { position:sticky; top:0; z-index:2; display:flex; align-items:center; gap:16px; background:rgb(30,35,41); margin:-1px -1px 0; padding:0 0 12px; }
   .install-chooser-head .eyebrow { flex:1; }
   .install-choices { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:20px 0; }
